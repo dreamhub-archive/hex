@@ -21,4 +21,6 @@ https://archive.atomixentertainment.org/hex
 
 Unusually for the games preserved here, this one carries an explicit licence. The source states: Copyright © 2006 Ben Gilmore, released under the **GNU General Public License, version 2 or (at your option) any later version**. The full notice is in `liscense.dm` — spelled as the author spelled it — and it governs this code, not anything on this organisation's other repositories.
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
